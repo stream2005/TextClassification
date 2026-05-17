@@ -1,0 +1,13 @@
+class,precision,recall,f1,correct,total,accuracy
+World,0.9521,0.9526,0.9524,1810,1900,0.9526
+Sports,0.9878,0.9832,0.9855,1868,1900,0.9832
+Business,0.9076,0.9200,0.9137,1748,1900,0.9200
+Sci/Tech,0.9176,0.9089,0.9133,1727,1900,0.9089
+
+overall
+metric,value
+test_loss,0.2040
+test_accuracy,0.9412
+macro_precision,0.9413
+macro_recall,0.9412
+macro_f1,0.9412
